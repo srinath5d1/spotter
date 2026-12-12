@@ -1,0 +1,10 @@
+# Web framework
+Django==6.1.4
+djangorestframework==3.18.3
+
+# HTTP client for the routing (OSRM) and geocoding (Nominatim) APIs
+requests==2.34.2
+
+# Fast geometry: route densification, distances, KD-tree for stations near the route
+numpy==2.5.5
+scipy==1.18.1
